@@ -1,5 +1,5 @@
 # SQLi: Structured Query Language Injection
-IT is SQL vulnerability that allows an attacker to manipulate how a website communicates with its database.
+It is SQL vulnerability that allows an attacker to manipulate how a website communicates with its database.
 Website will think that it's normal search, but it's code the attacker send.
 
 ## 2. Where it's happen?
