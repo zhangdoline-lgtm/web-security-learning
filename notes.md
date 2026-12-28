@@ -17,3 +17,4 @@ from cyberattacks like:
 The security mostly relies on https, firewalls and more
 
   # Currently I am using portswigger to learn and also deploying it's labs
+  I have been exposed to SQLi, XXS, Authentication, Burp Suite just a few to mention
