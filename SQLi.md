@@ -60,3 +60,5 @@ OR 1=1 =   since this condition is true it causes the database to trust eery inp
 SQLi is not magic. It happens because website trust user input too much. If developer check input well and use prepared statements, SQLi will fail. 
 
 I have solved most of the labs in portswigger relating to SQLi and hoping to use such skills in real bug bounty and pen tesing.
+
+
