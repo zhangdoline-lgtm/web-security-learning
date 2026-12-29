@@ -47,16 +47,24 @@ Note: I only test this for learning lab, not for real websites.
 ## 7. Portswigger labs 
 -Lab 1: SQL injection vulnerability in WHERE clause allowing retrieval of hidden data
 In this lab the website has hidden some data so the main goal is to retrieve all those hidden data.
-I use burp suite to capture m requests and reedit their query to category=Gift' OR '1'='1.
+I used burp suite to capture m requests and reedit their query to category=Gift' OR '1'='1.
 This payload cause the database or website to display all hiddnen data
 Gift'  = ' it closes the strings
 OR 1=1 =   since this condition is true it causes the database to trust eery input
 --    =    its a comment which remove all restrictions
 
--Lab 2:
+-Lab 2:SQL injection vulnerability allowing login bypass
+The main purpose of this lab is to login as a user (administrator) without knowings the password
+Specifically, for tis lab i didnt use burp, from my browser I typed *administrator'--* buh I  I also tried with burp anyways.
+ administrator = Identifies a valid username in the database.
+' =  Closes the username string in the SQL query.
+-- = Starts an SQL comment, causing the remaining part of the query to be ignored (depending on the database syntax)
+This vulnerability can be very dangerous because an attacker may bypass an application's authentication mechanism and gain access to another user's account without knowing their password.
+
+-Lab 3:SQL injection attack, querying the database type and version on Oracle
 
 
-## 7. My lesson for today
+## 8. My lesson for today
 SQLi is not magic. It happens because website trust user input too much. If developer check input well and use prepared statements, SQLi will fail. 
 
 I have solved most of the labs in portswigger relating to SQLi and hoping to use such skills in real bug bounty and pen tesing.
