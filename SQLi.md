@@ -44,6 +44,18 @@ Note: I only test this for learning lab, not for real websites.
 - Give database user small permission only
 - Show generic error message, no show database error to user
 
+## 7. Portswigger labs 
+-Lab 1: SQL injection vulnerability in WHERE clause allowing retrieval of hidden data
+In this lab the website has hidden some data so the main goal is to retrieve all those hidden data.
+I use burp suite to capture m requests and reedit their query to category=Gift' OR '1'='1.
+This payload cause the database or website to display all hiddnen data
+Gift'  = ' it closes the strings
+OR 1=1 =   since this condition is true it causes the database to trust eery input
+--    =    its a comment which remove all restrictions
+
+-Lab 2:
+
+
 ## 7. My lesson for today
 SQLi is not magic. It happens because website trust user input too much. If developer check input well and use prepared statements, SQLi will fail. 
 
