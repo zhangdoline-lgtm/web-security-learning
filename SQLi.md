@@ -68,7 +68,7 @@ This vulnerability can be very dangerous because an attacker may bypass an appli
 SQLi is not magic. It happens because website trust user input too much. If developer check input well and use prepared statements, SQLi will fail. 
 
 I have solved most of the labs in portswigger relating to SQLi and hoping to use such skills in real bug bounty and pen tesing.
-# NB: Ya can use burp in kali since it's has it preinstall. Buh I'm using the community edition offer by portswigger. 
+# NB: Ya can use burp in kali since it's has it preinstall. Buh I'm using the community edition offered by portswigger. 
 
 
 
